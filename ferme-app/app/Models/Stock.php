@@ -1,0 +1,13 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Stock extends Model
+{
+    protected $fillable = [
+        'nom','categorie','quantite_disponible','quantite_limite'
+    ];
+}
+
